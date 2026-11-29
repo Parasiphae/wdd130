@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact US | Whitewater Rafting</title>
-    <meta name="description" content="Whitewater Rafting is a company that specializes in organizing trips, providing watercraft, life jackets and all of the essentials to whitewater raft. This is the page where you can find our contact information and submit your inquiry ">
+    <title>Contact Us | Whitewater Rafting</title>
+    <meta name="description" content="Contact Whitewater Rafting Company for trip details, reservations, and inquiries. Find our address, phone number, email, and location in California.">
     <meta name="author" content="Arturo Santos Hurtado">
     <link rel="stylesheet" href="styles/rafting.css">
 </head>
@@ -23,55 +23,78 @@
         </nav>
     </header>
     <main>
-        <div class="contact">
+        <div class="contact-info">
             <h1>Whitewater Rafting Company</h1>
-            <article>
-                <p>123 Main River St.
-                    Kolov, CA
-                    +1 999 999 9999
-                    info@whitewater.com
-                </p>
-            </article>
+            <p>
+                123 Main River Street<br>
+                Kolob, California<br>
+                +1 999 999 9999<br>
+                info@whitewater.com
+            </p>
         </div>
-        <section class="FORM">
-            #MAP GOES HERE
-        </section>
-        <form>
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name" placeholder="Type in your name">
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email" placeholder="Type in your email">
-            <fieldset>
-                <legend>Message Purpose</legend>
-                <div class="options">
-                    <input type="checkbox" id="inquiry" name="inquiry">
-                    <label for="inquiry">General inquiry</label>
-                    <input type="checkbox" id="question" name="question">
-                    <label for="question">Reservation Question</label>
-                    <input type="checkbox" id="suggestion" name="suggestion">
-                    <label for="suggestion">Website Suggestion</label>
+
+        <section class="contact-grid">
+            <div class="map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6502594.546146657!2d-123.7975979!3d37.2691745!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x808fb9fe5f285e3d%3A0x8b5109a227086f55!2sCalifornia%2C%20USA!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" width="400" height="350" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Map of Whitewater Rafting location in California">
+                </iframe>
+            </div>
+
+            <form class="contact-form">
+                <div class="form-row">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Placeholder" required>
                 </div>
-            </fieldset>
-            <label for="message">Message</label>
-            <textarea id="message" name="message" placeholder="Type here"></textarea>
-            <input type="checkbox" id="newsletter" name="newsletter">
-            <label for="newsletter">Do not miss out on massive discounts! Subscribe to our monthly newsletter.</label>
-            <button type="submit">Get in touch!</button>
-        </form>
+
+                <div class="form-row">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Placeholder" required>
+                </div>
+
+                <div class="form-row radio-group">
+                    <span class="group-label">Message Purpose</span>
+                    <div class="options">
+                        <div class="radio-item">
+                            <input type="radio" id="inquiry" name="purpose">
+                            <label for="inquiry">General Inquiry</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="question" name="purpose">
+                            <label for="question">Reservation Question</label>
+                        </div>
+                        <div class="radio-item">
+                            <input type="radio" id="suggestion" name="purpose">
+                            <label for="suggestion">Website Suggestion</label>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-message">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4" placeholder="Type here" required></textarea>
+                </div>
+
+                <div class="newsletter-row">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Please Subscribe me to the monthly newsletter</label>
+                </div>
+
+                <button type="submit">Get in Touch!</button>
+            </form>
         </section>
-        <section class="adventures">
-            <h2>Adventure Awaits You!</h2>
+
+        <section class="employees">
+            <h2>We Are Here to Serve You</h2>
             <figure>
-                <img src="images/employee-1.webp" alt="Employee1 Profile">
-                <figcaption>Employee Profile</figcaption>
+                <img src="images/employee-1.webp" alt="Jon's Profile">
+                <figcaption>Jon's Profile</figcaption>
             </figure>
             <figure>
-                <img src="images/employee-2.webp" alt="Employee2 Profile">
-                <figcaption>Employee Profile</figcaption>
+                <img src="images/employee-2.webp" alt="Pedro's Profile">
+                <figcaption>Pedro's Profile</figcaption>
             </figure>
             <figure>
-                <img src="images/employee-3.webp" alt="Employee3 Profile">
-                <figcaption>Employee Profile</figcaption>
+                <img src="images/employee-3.webp" alt="Michele's Profile">
+                <figcaption>Michele's Profile</figcaption>
             </figure>
         </section>
     </main>

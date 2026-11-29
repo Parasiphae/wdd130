@@ -207,3 +207,171 @@ article {
     text-align: center;
     align-self: start;
 }
+
+/*additions for contact us */
+
+.contact-info {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.contact-info h1 {
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.contact-info p {
+    margin: 0 auto;
+    padding: 0;
+    line-height: 1.6;
+    font-weight: bold;
+}
+
+/* 2-Column Map & Form Layout */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+    margin: 0 0 24px 0;
+    padding: 0 16px;
+}
+
+.map iframe {
+    width: 100%;
+    height: 360px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    display: block;
+}
+
+/* Contact Form */
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 110px 1fr;
+    align-items: center;
+    gap: 10px;
+}
+
+.form-row label,
+.group-label {
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.form-row input[type="text"],
+.form-row input[type="email"] {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font-family: var(--body-font);
+}
+
+.radio-group {
+    align-items: start;
+}
+
+.options {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.options label {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+}
+
+.form-message {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.form-message label {
+    font-weight: bold;
+    font-size: 0.95rem;
+}
+
+.form-message textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font-family: var(--body-font);
+    resize: vertical;
+}
+
+.newsletter-row {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+}
+
+.contact-form button[type="submit"] {
+    width: 100%;
+    padding: 10px;
+    background-color: var(--primary-color);
+    color: var(--card-background);
+    border: none;
+    border-radius: 4px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.contact-form button[type="submit"]:hover {
+    background-color: var(--accent-color);
+}
+
+/* Employee Section (3 Columns match wireframe) */
+.employees {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    place-items: center;
+    background-color: var(--card-background);
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    padding: 20px;
+    margin: 16px;
+}
+
+.employees h2 {
+    grid-column: 1 / -1;
+    text-align: center;
+    color: var(--primary-color);
+    margin-bottom: 8px;
+}
+
+.employees figure {
+    text-align: center;
+    width: 100%;
+    max-width: 180px;
+}
+
+.employees img {
+    width: 100%;
+    height: 150px;
+    object-fit: cover;
+    border-radius: 6px;
+    display: block;
+    margin-bottom: 8px;
+}
+
+.employees figcaption {
+    font-weight: bold;
+    font-size: 0.95rem;
+}
