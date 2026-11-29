@@ -31,15 +31,17 @@ footer {
 h1,
 h2 {
     font-family: var(--heading-font);
-    color: var(--secondary-color);
+    color: var(--primary-color);
 }
 
-footer {
-    display: flex;
-    justify-content: space-evenly;
+p,
+section,
+article {
+    margin: 16px;
+    padding: 8px;
 }
 
-/* Header & Navigation */
+/* Header & Footer */
 
 header.grid {
     display: grid;
@@ -56,19 +58,11 @@ header.grid {
     display: block;
 }
 
-nav.flex {
-    margin: 0;
-    padding: 0;
-}
-
 nav ul {
     display: flex;
     justify-content: space-around;
     align-items: center;
-    width: 100%;
     list-style-type: none;
-    margin: 0;
-    padding: 0;
 }
 
 nav li a {
@@ -77,31 +71,35 @@ nav li a {
     padding: 8px 16px;
     text-decoration: none;
     font-weight: bold;
-    border-radius: 4px;
-    transition: background-color 0.2s ease;
 }
 
-p,
-section,
-article {
-    margin: 16px;
-    padding: 8px;
+footer {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
 }
 
 .socialmedia a {
     text-decoration: none;
 }
 
-/* Hero Section */
+.socialmedia img {
+    width: 32px;
+    height: auto;
+}
+
+/* Hero & History Sections (About Page) */
 
 .hero {
     position: relative;
 }
 
-.hero img {
+.hero img,
+.adventures img {
     display: block;
     width: 100%;
     height: auto;
+    object-fit: cover;
 }
 
 .hero h1 {
@@ -117,8 +115,6 @@ article {
 
 .hero article {
     position: absolute;
-    font-family: var(--body-font);
-    color: var(--text-color);
     bottom: 5px;
     background-color: var(--card-background);
     height: 35%;
@@ -131,19 +127,15 @@ article {
     float: right;
     margin: 12px;
     width: 200px;
-    height: auto;
 }
 
 .hero article p {
-    height: auto;
     width: 183px;
     margin: 12px;
     position: relative;
     top: 12px;
     right: 3px;
 }
-
-/* History Section */
 
 .history {
     display: grid;
@@ -155,101 +147,67 @@ article {
     border-radius: 8px;
 }
 
-.history h2 {
+.history h2,
+.adventures h2,
+.employees h2 {
     grid-column: 1 / -1;
     text-align: center;
-    margin-bottom: 8px;
+    margin: 0;
 }
 
 .history img {
-    align-self: center;
     height: 12rem;
     width: auto;
     border-radius: 6px;
 }
 
-.history p {
+.history p,
+.contact-info p {
     margin: 0;
     padding: 0;
-    color: var(--text-color);
-}
-
-/* Footer & Utility Classes */
-
-.socialmedia img {
-    width: 32px;
-    height: auto;
 }
 
 .adventures {
     display: grid;
     grid-template-columns: repeat(5, 1fr);
-    grid-template-rows: auto;
     gap: 16px;
     place-items: center;
 }
 
-.adventures img {
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-    display: block;
-
-}
-
-.adventures h2 {
-    grid-column: 1/-1;
+.adventures figcaption,
+.employees figure {
     text-align: center;
-    margin: 0;
 }
 
-.adventures figcaption {
-    text-align: center;
-    align-self: start;
-}
-
-/*additions for contact us */
+/* Contact Us Page */
 
 .contact-info {
     text-align: center;
-    margin-bottom: 24px;
-}
-
-.contact-info h1 {
-    color: var(--primary-color);
-    margin-bottom: 8px;
-}
-
-.contact-info p {
-    margin: 0 auto;
-    padding: 0;
     line-height: 1.6;
     font-weight: bold;
 }
 
-/* 2-Column Map & Form Layout */
 .contact-grid {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 24px;
     align-items: start;
-    margin: 0 0 24px 0;
-    padding: 0 16px;
 }
 
 .map iframe {
     width: 100%;
-    height: 360px;
+    height: 350px;
     border: 1px solid #ccc;
     border-radius: 6px;
     display: block;
 }
 
-/* Contact Form */
-.contact-form {
+.contact-form,
+.options,
+.form-message {
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 10px;
 }
 
 .form-row {
@@ -260,56 +218,21 @@ article {
 }
 
 .form-row label,
-.group-label {
+.group-label,
+.form-message label,
+.employees figcaption {
     font-weight: bold;
     font-size: 0.95rem;
 }
 
-.form-row input[type="text"],
-.form-row input[type="email"] {
+.contact-form input[type="text"],
+.contact-form input[type="email"],
+.contact-form textarea {
     width: 100%;
-    padding: 8px 10px;
+    padding: 8px;
     border: 1px solid #999;
     border-radius: 4px;
     font-family: var(--body-font);
-}
-
-.radio-group {
-    align-items: start;
-}
-
-.options {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-}
-
-.options label {
-    font-weight: normal;
-    display: flex;
-    align-items: center;
-    gap: 8px;
-    cursor: pointer;
-}
-
-.form-message {
-    display: flex;
-    flex-direction: column;
-    gap: 6px;
-}
-
-.form-message label {
-    font-weight: bold;
-    font-size: 0.95rem;
-}
-
-.form-message textarea {
-    width: 100%;
-    padding: 8px 10px;
-    border: 1px solid #999;
-    border-radius: 4px;
-    font-family: var(--body-font);
-    resize: vertical;
 }
 
 .newsletter-row {
@@ -319,8 +242,7 @@ article {
     font-size: 0.9rem;
 }
 
-.contact-form button[type="submit"] {
-    width: 100%;
+.contact-form button {
     padding: 10px;
     background-color: var(--primary-color);
     color: var(--card-background);
@@ -328,15 +250,8 @@ article {
     border-radius: 4px;
     font-size: 1rem;
     font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.2s ease;
 }
 
-.contact-form button[type="submit"]:hover {
-    background-color: var(--accent-color);
-}
-
-/* Employee Section (3 Columns match wireframe) */
 .employees {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -346,32 +261,13 @@ article {
     border: 1px solid #ccc;
     border-radius: 8px;
     padding: 20px;
-    margin: 16px;
-}
-
-.employees h2 {
-    grid-column: 1 / -1;
-    text-align: center;
-    color: var(--primary-color);
-    margin-bottom: 8px;
-}
-
-.employees figure {
-    text-align: center;
-    width: 100%;
-    max-width: 180px;
 }
 
 .employees img {
-    width: 100%;
-    height: 150px;
+    width: 160px;
+    height: 140px;
     object-fit: cover;
     border-radius: 6px;
     display: block;
     margin-bottom: 8px;
-}
-
-.employees figcaption {
-    font-weight: bold;
-    font-size: 0.95rem;
 }
