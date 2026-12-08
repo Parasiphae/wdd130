@@ -11,7 +11,7 @@
 </head>
 
 <body>
-    <header>
+    <header class="grid">
         <img class="logo" src="images/logowwr.jpg" alt="Whitewater Rafting - logo">
         <nav class="flex">
             <ul>
@@ -25,22 +25,62 @@
 
 
     <main>
-
         <div class="home-hero">
             <h1>WHITEWATER RAFTING</h1>
-            <img scr="images/hero.webp" alt="Rio Grande expedition">
+            <img src="images/hero.webp" alt="Rio Grande expedition">
         </div>
 
-        <section class="newsletter-grid">
+
+        <section class="cta">
+            <a href="trips.html" class="btn">CHECK OUT OUR EXPEDITIONS</a>
+        </section>
+
+        <section class="home-grid">
+            <article>
+                <img src="images/rio-grande.webp" alt="Rio Grande class 4 Daredevil expedition">
+                <p>Take on the Rio Grande's most daring rapids. Certified guides lead every group; provide all helmets, jackets and a full crashcourse for experimented rafters to tackle this challenge like a pro! </p>
+            </article>
+
+            <article>
+                <img src="images/sumidero.webp" alt="Wild mexican canyon rafting">
+                <p>Enjoy the panoramic valley views and smooth river rapids for rafters of all experience levels. Our missin is to connect families and outdoor newcomers with unforgettable ourdoor adventures in a safe, welcoming envoirment. </p>
+            </article>
+
+        </section>
+
+
+        <form class="newsletter-grid">
+            <h2>Join our monthly River Report</h2>
+            <div class="form-row">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" placeholder="Your Full Name" required>
+            </div>
 
             <div class="form-row">
                 <label for="email">Email</label>
-                <input type="email" id="email" name="email" placeholder="montly news" required>
+                <input type="email" id="email" name="email" placeholder="you@example.com" required>
             </div>
 
+            <button type="submit">Subscribe today/ Unsubscribe anytime!</button>
 
-        </section>
+        </form>
+
     </main>
+
+    <footer>
+        <p>©2026 Whitewater Rafting - Arturo Santos Hurtado</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook.svg" alt="Facebook">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin.svg" alt="LinkedIn">
+            </a>
+            <a href="https://instagram.com">
+                <img src="images/instagram.svg" alt="Instagram">
+            </a>
+        </nav>
+    </footer>
 
 </body>
 

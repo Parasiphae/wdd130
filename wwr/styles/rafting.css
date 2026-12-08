@@ -271,3 +271,70 @@ footer {
     display: block;
     margin-bottom: 8px;
 }
+
+/*home page*/
+.home-hero {
+    position: relative;
+    padding-bottom: 16px;
+}
+
+.home-hero img {
+    width: 100%;
+    height: auto;
+}
+
+.home-hero h1 {
+    position: absolute;
+    top: 200px;
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    opacity: 1;
+    color: #ffffff;
+    background-color: rgba(27, 73, 101, 0.85);
+}
+
+.btn {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #1b4965;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+
+}
+
+.newsletter-grid {
+    margin-bottom: 16px;
+    position: relative;
+}
+
+.newsletter-grid button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #1b4965;
+    color: #ffffff;
+    text-decoration: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    margin-top: 16px;
+}
+
+.cta {
+    height: auto;
+    display: grid;
+    text-align: center;
+
+}
+
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    width: 100%;
+    height: auto;
+    border-radius: 6px;
+}
